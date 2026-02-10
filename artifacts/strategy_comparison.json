@@ -1,0 +1,23 @@
+[
+  {
+    "answer_length": 117,
+    "confidence": 1.0,
+    "evidence_ids": [
+      "02_early_infancy_2-4_months"
+    ],
+    "fallback_reason": null,
+    "fallback_used": false,
+    "strategy": "age-filtered-keyword"
+  },
+  {
+    "answer_length": 165,
+    "confidence": 1.0,
+    "evidence_ids": [
+      "02_early_infancy_2-4_months",
+      "01_newborn_0-2_months"
+    ],
+    "fallback_reason": null,
+    "fallback_used": false,
+    "strategy": "keyword"
+  }
+]

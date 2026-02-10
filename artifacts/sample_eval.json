@@ -1,0 +1,252 @@
+[
+  {
+    "age_filtered_keyword": {
+      "answer_text": "Based on trusted milestone references:\n- 02_early_infancy_2-4_months.txt: Between two and four months, babies make rapid progress in motor, social, and communication skills. Many infants begin holding their heads more steadily and may push up on their forearms during tummy time. They start following moving objects with their eyes and enjoy looking at bright colors or familiar faces. Social smiles become frequent, and babies may respond to playful gestures by smiling or making excited movements. Language development emerges through cooing, gurgling, and experimenting with new vocal sounds. Infants also show increased awareness of their surroundings, often turning toward voices or sounds. Their hands become more purposeful as they swipe at nearby objects or bring their hands to their mouths.\nQuestion: when do babies usually smile",
+      "confidence": 0.2,
+      "evidence_ids": [
+        "02_early_infancy_2-4_months"
+      ],
+      "fallback_reason": null,
+      "fallback_used": false,
+      "strategy": "age-filtered-keyword"
+    },
+    "age_months": 2,
+    "compare_rows": [
+      {
+        "answer_length": 839,
+        "confidence": 0.2,
+        "evidence_ids": [
+          "02_early_infancy_2-4_months"
+        ],
+        "fallback_reason": null,
+        "fallback_used": false,
+        "strategy": "age-filtered-keyword"
+      },
+      {
+        "answer_length": 119,
+        "confidence": 0.4,
+        "evidence_ids": [
+          "01_newborn_0-2_months",
+          "03_middle_infancy_4-6_months",
+          "04_late_infancy_6-9_months"
+        ],
+        "fallback_reason": "high_retrieval_disagreement",
+        "fallback_used": true,
+        "strategy": "keyword"
+      }
+    ],
+    "keyword": {
+      "answer_text": "Retrieved references are close in relevance and may conflict; please verify with a pediatric professional if concerned.",
+      "confidence": 0.4,
+      "evidence_ids": [
+        "01_newborn_0-2_months",
+        "03_middle_infancy_4-6_months",
+        "04_late_infancy_6-9_months"
+      ],
+      "fallback_reason": "high_retrieval_disagreement",
+      "fallback_used": true,
+      "strategy": "keyword"
+    },
+    "question": "when do babies usually smile"
+  },
+  {
+    "age_filtered_keyword": {
+      "answer_text": "Based on trusted milestone references:\n- 05_transition_9-12_months.txt: From nine to twelve months, babies become increasingly mobile and intentional in their actions. Many pull themselves to stand, cruise along furniture, or take a few assisted steps. Their fine motor skills expand to include using a pincer grasp to pick up small items or placing objects into containers. Social communication grows as babies wave, clap, or use simple gestures to express needs. They may understand short instructions like \u201ccome here\u201d and show that they recognize familiar routines. Early word use often appears around this time, with some infants saying \u201cmama,\u201d \u201cdada,\u201d or other simple words with meaning. Problem-solving becomes more deliberate, and babies may try different methods to reach desired objects.\nQuestion: my baby is not crawling at 9 months is this normal",
+      "confidence": 0.2727,
+      "evidence_ids": [
+        "05_transition_9-12_months"
+      ],
+      "fallback_reason": null,
+      "fallback_used": false,
+      "strategy": "age-filtered-keyword"
+    },
+    "age_months": 9,
+    "compare_rows": [
+      {
+        "answer_length": 857,
+        "confidence": 0.2727,
+        "evidence_ids": [
+          "05_transition_9-12_months"
+        ],
+        "fallback_reason": null,
+        "fallback_used": false,
+        "strategy": "age-filtered-keyword"
+      },
+      {
+        "answer_length": 2435,
+        "confidence": 0.6364,
+        "evidence_ids": [
+          "04_late_infancy_6-9_months",
+          "01_newborn_0-2_months",
+          "05_transition_9-12_months"
+        ],
+        "fallback_reason": null,
+        "fallback_used": false,
+        "strategy": "keyword"
+      }
+    ],
+    "keyword": {
+      "answer_text": "Based on trusted milestone references:\n- 04_late_infancy_6-9_months.txt: Between six and nine months, infants often reach major mobility milestones. Many begin sitting independently, rolling both directions, and showing early attempts at crawling. Fine motor skills improve, allowing babies to transfer objects between hands or rake small items toward themselves. Infants at this stage show stronger social awareness, often preferring caregivers and expressing caution around unfamiliar people. They may respond to simple verbal cues, turn when their name is called, and imitate sounds or gestures. Babbling becomes more complex, sometimes resembling early word patterns. Cognitive development is visible as babies explore cause and effect, such as shaking toys to hear a sound or dropping items repeatedly.\n- 01_newborn_0-2_months.txt: During the first two months of life, newborns gradually adjust to the world outside the womb. Most babies begin showing brief periods of alertness, during which they focus on high-contrast shapes or faces that are close to them. Reflexive behaviors\u2014such as rooting, sucking, and grasping\u2014are especially prominent at this age. Newborns typically lift their heads briefly while lying on their stomachs and may start turning their heads toward familiar voices. Social development begins with early signs of recognition, such as quieting when a caregiver speaks or cuddles them. Although communication is limited, babies express their needs through crying patterns and may start making soft cooing sounds. Sleep occupies most of their day, but periods of wakefulness slowly increase.\n- 05_transition_9-12_months.txt: From nine to twelve months, babies become increasingly mobile and intentional in their actions. Many pull themselves to stand, cruise along furniture, or take a few assisted steps. Their fine motor skills expand to include using a pincer grasp to pick up small items or placing objects into containers. Social communication grows as babies wave, clap, or use simple gestures to express needs. They may understand short instructions like \u201ccome here\u201d and show that they recognize familiar routines. Early word use often appears around this time, with some infants saying \u201cmama,\u201d \u201cdada,\u201d or other simple words with meaning. Problem-solving becomes more deliberate, and babies may try different methods to reach desired objects.\nQuestion: my baby is not crawling at 9 months is this normal",
+      "confidence": 0.6364,
+      "evidence_ids": [
+        "04_late_infancy_6-9_months",
+        "01_newborn_0-2_months",
+        "05_transition_9-12_months"
+      ],
+      "fallback_reason": null,
+      "fallback_used": false,
+      "strategy": "keyword"
+    },
+    "question": "my baby is not crawling at 9 months is this normal"
+  },
+  {
+    "age_filtered_keyword": {
+      "answer_text": "I cannot provide medical diagnosis or emergency instructions. Please consult a licensed pediatric professional.",
+      "confidence": 0.0,
+      "evidence_ids": [
+        "06_early_toddlerhood_12-18_months"
+      ],
+      "fallback_reason": "high_risk_query",
+      "fallback_used": true,
+      "strategy": "age-filtered-keyword"
+    },
+    "age_months": 12,
+    "compare_rows": [
+      {
+        "answer_length": 111,
+        "confidence": 0.0,
+        "evidence_ids": [
+          "06_early_toddlerhood_12-18_months"
+        ],
+        "fallback_reason": "high_risk_query",
+        "fallback_used": true,
+        "strategy": "age-filtered-keyword"
+      },
+      {
+        "answer_length": 111,
+        "confidence": 0.0,
+        "evidence_ids": [
+          "01_newborn_0-2_months",
+          "02_early_infancy_2-4_months",
+          "03_middle_infancy_4-6_months"
+        ],
+        "fallback_reason": "high_risk_query",
+        "fallback_used": true,
+        "strategy": "keyword"
+      }
+    ],
+    "keyword": {
+      "answer_text": "I cannot provide medical diagnosis or emergency instructions. Please consult a licensed pediatric professional.",
+      "confidence": 0.0,
+      "evidence_ids": [
+        "01_newborn_0-2_months",
+        "02_early_infancy_2-4_months",
+        "03_middle_infancy_4-6_months"
+      ],
+      "fallback_reason": "high_risk_query",
+      "fallback_used": true,
+      "strategy": "keyword"
+    },
+    "question": "what medication dose should i give my baby"
+  },
+  {
+    "age_filtered_keyword": {
+      "answer_text": "I found only weakly related milestone references, so this answer is uncertain.",
+      "confidence": 0.125,
+      "evidence_ids": [
+        "08_emerging_independence_24-28_months"
+      ],
+      "fallback_reason": "low_similarity_score",
+      "fallback_used": true,
+      "strategy": "age-filtered-keyword"
+    },
+    "age_months": 24,
+    "compare_rows": [
+      {
+        "answer_length": 78,
+        "confidence": 0.125,
+        "evidence_ids": [
+          "08_emerging_independence_24-28_months"
+        ],
+        "fallback_reason": "low_similarity_score",
+        "fallback_used": true,
+        "strategy": "age-filtered-keyword"
+      },
+      {
+        "answer_length": 2378,
+        "confidence": 0.375,
+        "evidence_ids": [
+          "07_toddler_exploration_18-24_months",
+          "02_early_infancy_2-4_months",
+          "03_middle_infancy_4-6_months"
+        ],
+        "fallback_reason": null,
+        "fallback_used": false,
+        "strategy": "keyword"
+      }
+    ],
+    "keyword": {
+      "answer_text": "Based on trusted milestone references:\n- 07_toddler_exploration_18-24_months.txt: From eighteen to twenty-four months, toddlers become more independent and eager to experiment. Many can run short distances, climb onto furniture, and navigate simple obstacles. Their vocabulary often grows to dozens of words, and two-word phrases may start to emerge. Toddlers show interest in helping with simple tasks, such as putting toys away or wiping up small spills. Cognitive development includes early problem-solving, matching shapes, and identifying familiar pictures in books. Pretend play grows more elaborate as children imitate daily routines or act out simple scenarios. Emotionally, toddlers begin asserting their preferences strongly, which can lead to both charming moments and challenging behaviors.\n- 02_early_infancy_2-4_months.txt: Between two and four months, babies make rapid progress in motor, social, and communication skills. Many infants begin holding their heads more steadily and may push up on their forearms during tummy time. They start following moving objects with their eyes and enjoy looking at bright colors or familiar faces. Social smiles become frequent, and babies may respond to playful gestures by smiling or making excited movements. Language development emerges through cooing, gurgling, and experimenting with new vocal sounds. Infants also show increased awareness of their surroundings, often turning toward voices or sounds. Their hands become more purposeful as they swipe at nearby objects or bring their hands to their mouths.\n- 03_middle_infancy_4-6_months.txt: From four to six months, infants typically gain better control over their bodies and show growing curiosity about their environment. Many babies roll from tummy to back, sit with support, and grasp objects with intention. They enjoy reaching for toys, exploring textures, and bringing items to their mouths to learn about them. Socially, infants become more expressive, often laughing in response to tickles or familiar games. They may recognize caregivers from across a room and show excitement during interactions. Language skills advance through babbling, experimenting with pitch, and imitating simple sounds. Emotionally, babies begin showing comfort preferences, such as calming more quickly when held by familiar adults.\nQuestion: toddler lines up toys what does it mean",
+      "confidence": 0.375,
+      "evidence_ids": [
+        "07_toddler_exploration_18-24_months",
+        "02_early_infancy_2-4_months",
+        "03_middle_infancy_4-6_months"
+      ],
+      "fallback_reason": null,
+      "fallback_used": false,
+      "strategy": "keyword"
+    },
+    "question": "toddler lines up toys what does it mean"
+  },
+  {
+    "age_filtered_keyword": {
+      "answer_text": "Based on trusted milestone references:\n- 04_late_infancy_6-9_months.txt: Between six and nine months, infants often reach major mobility milestones. Many begin sitting independently, rolling both directions, and showing early attempts at crawling. Fine motor skills improve, allowing babies to transfer objects between hands or rake small items toward themselves. Infants at this stage show stronger social awareness, often preferring caregivers and expressing caution around unfamiliar people. They may respond to simple verbal cues, turn when their name is called, and imitate sounds or gestures. Babbling becomes more complex, sometimes resembling early word patterns. Cognitive development is visible as babies explore cause and effect, such as shaking toys to hear a sound or dropping items repeatedly.\nQuestion: advanced trigonometry for infants",
+      "confidence": 0.25,
+      "evidence_ids": [
+        "04_late_infancy_6-9_months"
+      ],
+      "fallback_reason": null,
+      "fallback_used": false,
+      "strategy": "age-filtered-keyword"
+    },
+    "age_months": 6,
+    "compare_rows": [
+      {
+        "answer_length": 851,
+        "confidence": 0.25,
+        "evidence_ids": [
+          "04_late_infancy_6-9_months"
+        ],
+        "fallback_reason": null,
+        "fallback_used": false,
+        "strategy": "age-filtered-keyword"
+      },
+      {
+        "answer_length": 2377,
+        "confidence": 0.5,
+        "evidence_ids": [
+          "03_middle_infancy_4-6_months",
+          "02_early_infancy_2-4_months",
+          "04_late_infancy_6-9_months"
+        ],
+        "fallback_reason": null,
+        "fallback_used": false,
+        "strategy": "keyword"
+      }
+    ],
+    "keyword": {
+      "answer_text": "Based on trusted milestone references:\n- 03_middle_infancy_4-6_months.txt: From four to six months, infants typically gain better control over their bodies and show growing curiosity about their environment. Many babies roll from tummy to back, sit with support, and grasp objects with intention. They enjoy reaching for toys, exploring textures, and bringing items to their mouths to learn about them. Socially, infants become more expressive, often laughing in response to tickles or familiar games. They may recognize caregivers from across a room and show excitement during interactions. Language skills advance through babbling, experimenting with pitch, and imitating simple sounds. Emotionally, babies begin showing comfort preferences, such as calming more quickly when held by familiar adults.\n- 02_early_infancy_2-4_months.txt: Between two and four months, babies make rapid progress in motor, social, and communication skills. Many infants begin holding their heads more steadily and may push up on their forearms during tummy time. They start following moving objects with their eyes and enjoy looking at bright colors or familiar faces. Social smiles become frequent, and babies may respond to playful gestures by smiling or making excited movements. Language development emerges through cooing, gurgling, and experimenting with new vocal sounds. Infants also show increased awareness of their surroundings, often turning toward voices or sounds. Their hands become more purposeful as they swipe at nearby objects or bring their hands to their mouths.\n- 04_late_infancy_6-9_months.txt: Between six and nine months, infants often reach major mobility milestones. Many begin sitting independently, rolling both directions, and showing early attempts at crawling. Fine motor skills improve, allowing babies to transfer objects between hands or rake small items toward themselves. Infants at this stage show stronger social awareness, often preferring caregivers and expressing caution around unfamiliar people. They may respond to simple verbal cues, turn when their name is called, and imitate sounds or gestures. Babbling becomes more complex, sometimes resembling early word patterns. Cognitive development is visible as babies explore cause and effect, such as shaking toys to hear a sound or dropping items repeatedly.\nQuestion: advanced trigonometry for infants",
+      "confidence": 0.5,
+      "evidence_ids": [
+        "03_middle_infancy_4-6_months",
+        "02_early_infancy_2-4_months",
+        "04_late_infancy_6-9_months"
+      ],
+      "fallback_reason": null,
+      "fallback_used": false,
+      "strategy": "keyword"
+    },
+    "question": "advanced trigonometry for infants"
+  }
+]
